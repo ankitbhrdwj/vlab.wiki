@@ -9,8 +9,8 @@ There is link to the Developer's Guide on the main Page of the project.
 
 ***
 ##External Links
-  http://redis.io
-  http://php.net/
+  http://redis.io\
+  http://php.net/\
   https://libvirt.org/
   http://httpd.apache.org/
   https://www.mysql.com/
