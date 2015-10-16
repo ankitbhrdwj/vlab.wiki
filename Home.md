@@ -1,12 +1,22 @@
 #vLAB wiki
 ***
 ##User Guide
-I will write everything related to installation, configuration etc.
+There is link to the User Guide on the main Page of the project.
 
 ***
 ##Developer Guide
-I will try to write for hacking into the system.
+There is link to the Developer's Guide on the main Page of the project.
 
 ***
 ##External Links
-Link to useful article related to our system.
+  http://redis.io
+  http://php.net/
+  https://libvirt.org/
+  http://httpd.apache.org/
+  https://www.mysql.com/
+  http://libvirt.org/php/
+  http://zookeeper.apache.org
+  http://wiki.qemu.org/Main_Page
+  http://wiki.libvirt.org/page/Qemu_guest_agent
+  http://www.sheepdog-project.org/doc/start_the_cluster.html
+  http://www.ubuntu.com/download/desktop/install-ubuntu-deskto
